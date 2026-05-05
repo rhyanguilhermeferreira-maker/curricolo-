@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  width: 210mm;
+  min-height: 297mm;
+  margin: auto;
+  background-color: white;
+  display: flex;
+}
+
+.sidebar {
+  width: 40%;
+  background-color: #85327a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+.foto {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.content {
+  width: 70%;
+  padding: 20px;
+}
+
+.header {
+  border-bottom: 2px solid lab(45.35% 73.74 -56.76);
+  margin-bottom: 15px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  color: #9326be;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+#ladoEsquerdo {
+    color: #ffffff;
+}
